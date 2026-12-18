@@ -1,8 +1,8 @@
 package llm_test
 
 import (
+	"fmt"
 	"webtyp.com/context"
-	"webtyp.com/fmt"
 	"webtyp.com/llm"
 )
 

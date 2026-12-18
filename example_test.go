@@ -3,8 +3,8 @@ package llm_test
 import (
 	"testing"
 
+	"fmt"
 	"webtyp.com/context"
-	"webtyp.com/fmt"
 	"webtyp.com/llm"
 )
 
